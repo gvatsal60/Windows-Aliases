@@ -121,7 +121,7 @@ repos:
         args: ['-i', '4']
   # ShellCheck hook for linting shell scripts
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: "v0.11.0.1"
+    rev: "v0.11.0.1-1"
     hooks:
       - id: shellcheck
         name: shellcheck
@@ -158,7 +158,7 @@ repos:
       - id: checkmake
   # SQLFluff for linting and fixing SQL files
   - repo: https://github.com/sqlfluff/sqlfluff
-    rev: "4.5.0"
+    rev: "4.6.0"
     hooks:
       - id: sqlfluff-lint
       - id: sqlfluff-fix
@@ -169,7 +169,7 @@ repos:
       - id: rubocop
   # Terraform-py for formatting and validating Terraform files
   - repo: https://github.com/AleksaC/terraform-py
-    rev: "v1.17.2"
+    rev: "v1.17.3"
     hooks:
       - id: tf-fmt
       - id: tf-validate
